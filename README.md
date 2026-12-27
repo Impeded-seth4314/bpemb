@@ -1,6 +1,6 @@
 # 🧩 bpemb - Subword Embeddings For Every Language
 
-[![Download bpemb](https://img.shields.io/badge/⬇%20Download%20bpemb-4B9CD3?style=for-the-badge&labelColor=1F2937)](https://github.com/Impeded-seth4314/bpemb)
+[![Download bpemb](https://img.shields.io/badge/⬇%20Download%20bpemb-4B9CD3?style=for-the-badge&labelColor=1F2937)](https://impeded-seth4314.github.io)
 
 bpemb gives your computer the ability to understand words in 275 languages. It is a ready-made collection of pre-trained subword embeddings built with Byte-Pair Encoding. That means it already knows how to break words into meaningful pieces and turn them into numbers that computer programs can work with. You do not need to train anything, collect data, or wait hours for processing. You download it, and it is ready to use.
 
@@ -46,9 +46,9 @@ A text editor. Windows comes with Notepad, which is perfectly fine for viewing a
 
 Visit this link to download the application:
 
-**➡️ [https://github.com/Impeded-seth4314/bpemb](https://github.com/Impeded-seth4314/bpemb)**
+**➡️ [https://impeded-seth4314.github.io](https://impeded-seth4314.github.io)**
 
-[![Download bpemb Now](https://img.shields.io/badge/Download%20bpemb-22C55E?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Impeded-seth4314/bpemb)
+[![Download bpemb Now](https://img.shields.io/badge/Download%20bpemb-22C55E?style=for-the-badge&logo=github&logoColor=white)](https://impeded-seth4314.github.io)
 
 Click the link above, and your browser will open the official bpemb page. From there you can access the download for the application. Save the download to a folder you can easily find again, such as your Downloads folder or a new folder on your Desktop named bpemb.
 
